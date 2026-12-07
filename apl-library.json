@@ -1,0 +1,20 @@
+{
+  "name": "tfidf_matcher",
+  "package": "tfidf-matcher",
+  "version": "1.0.0",
+  "title": "مكتبة tfidf_matcher — مكتبة test للغة APL للغة APL",
+  "description": "مكتبة test للغة APL. كلمات عربية للغة APL تلف حزمة test.",
+  "entry": "tfidf_matcher_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tfidf-matcher"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tfidf_matcher"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tfidf_matcher"
+}
