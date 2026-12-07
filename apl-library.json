@@ -2,7 +2,7 @@
   "name": "tfidf_matcher",
   "package": "tfidf-matcher",
   "version": "1.0.0",
-  "title": "مكتبة tfidf_matcher — مكتبة test للغة APL للغة APL",
+  "title": "مكتبة tfidf_matcher للغة APL",
   "description": "مكتبة test للغة APL. كلمات عربية للغة APL تلف حزمة test.",
   "entry": "tfidf_matcher_funcs.py",
   "license": "PSF-2.0",
